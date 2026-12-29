@@ -1,4 +1,6 @@
-# 🛡️ AegisPrime
+<p align="center"><img src="shield.webp" alt="AegisPrime shield" width="220"></p>
+
+# AegisPrime
 
 **A cybersecurity AI assistant — a custom LLM knowledge base with a live web interface.**
 
